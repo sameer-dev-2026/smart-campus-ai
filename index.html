@@ -431,7 +431,7 @@ async function sendChat(){
     box.scrollTop = box.scrollHeight;
 
     try {
-        const response = await fetch("http://localhost:3000/api/chat", {
+        const response = await fetch("https://smart-campus-ai-9rgh.onrender.com/api/chat", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
